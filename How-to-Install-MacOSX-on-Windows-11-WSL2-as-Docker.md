@@ -3,6 +3,8 @@
 ### 1. Install WSL on Windows 11 and reboot
 wsl.exe –install
 
+[doc] https://docs.microsoft.com/en-us/windows/wsl/install
+
 ### 2. Add nestedVirtualization to the end wsl2 config file (If the file doesn't exist, create it).
 - C:/Users/<Your_user>/.wslconfig 
 [wsl2]
