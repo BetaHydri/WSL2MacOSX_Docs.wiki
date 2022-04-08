@@ -45,7 +45,7 @@ https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
 1.	sudo su
 2.	Monterey MacOSX:
 
-` docker run -it
+`docker run -it
     --device /dev/kvm
     -p 5999:5999 \
     -p 5998:5998 \
@@ -62,7 +62,7 @@ Sample docker imaging install process output:
 
 ### 6. Set VNC password to be able to connect with VNC Viewer. 
 -	Type: _**change vnc password**_ into the docker terminal and set a VNC password (must be repeated when restarting MacOSX docker image)
--	 next: STEP 7
+-	Next follow: **STEP 7**
 -	(When you want to stop QEMU and stop Docker image type: q)
 
 ![image](https://user-images.githubusercontent.com/33145073/162476839-83341443-d1f2-4391-8222-f067a301a096.png)
