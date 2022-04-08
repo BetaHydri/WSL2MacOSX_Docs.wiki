@@ -1,4 +1,4 @@
-# OSX auf WSL2 - Docker-OSX with WSL (Windows Subsystem for Linux)
+# Mac OSX on Windows 10/11 (WSL2 - Windows Subsystem for Linux) in Docker
 
 ### 1. Install WSL on Windows 11 and reboot
 wsl.exe –install
