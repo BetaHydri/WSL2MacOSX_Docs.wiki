@@ -38,7 +38,9 @@ https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
  `-e "DISPLAY=${DISPLAY:-:0.0}" \`
  `-e EXTRA="-display none -vnc 0.0.0.0:99,password=on" \`
  `sickcodes/docker-osx:big-sur`
+
  -----------------------------------------------------------------------------------------------------------------------------------------
+
 1.	sudo su
 2.	Monterey MacOSX:
 
@@ -52,8 +54,9 @@ https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
     `-e GENERATE_UNIQUE=true \`
     `-e MASTER_PLIST_URL='https://raw.githubusercontent.com/sickcodes/osx-serial-generator/master/config-custom.plist' \`
     `sickcodes/docker-osx:Monterey`
- 
+
 Sample docker imaging install process output:
+
 ![image](https://user-images.githubusercontent.com/33145073/162476786-1d974d02-87e5-4096-8468-bf6cbdecb48a.png)
 
 ### 6. Set VNC password to be able to connect with VNC Viewer. 
