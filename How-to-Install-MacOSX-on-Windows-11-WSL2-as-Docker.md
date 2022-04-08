@@ -76,7 +76,7 @@ Download VNC Viewer for Windows | VNC® Connect (realvnc.com)
 
 ![image](https://user-images.githubusercontent.com/33145073/162476996-b36653f2-50d7-4a29-a4b1-0a00f34eb1e9.png)
 
-### 8. Erase partition and install MacOSX
+### 8. Installation Screen 1st prepare/erase partition and then install MacOSX
 -	Select Disk Utility to erase QEMU Hardisk Media (Virtualized: First Disk)
 
 
