@@ -64,7 +64,7 @@ Sample docker imaging install process output:
 -	Type: _**change vnc password**_ into the docker terminal and set a VNC password (must be repeated when restarting MacOSX docker image)
 -	Next follow: **STEP 7**
 -	(When you want to stop QEMU and stop Docker image type: q)
--       To start docker image: **docker start -a -i `docker ps -q -l`**
+-       To start docker image: docker start -a -i `docker ps -q -l`
 
 ![image](https://user-images.githubusercontent.com/33145073/162476839-83341443-d1f2-4391-8222-f067a301a096.png)
 
