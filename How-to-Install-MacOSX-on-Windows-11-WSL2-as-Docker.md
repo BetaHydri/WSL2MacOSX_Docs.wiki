@@ -1,12 +1,14 @@
-OSX auf WSL2 - Docker-OSX with WSL (Windows Subsystem for Linux)
+# OSX auf WSL2 - Docker-OSX with WSL (Windows Subsystem for Linux)
 
-1. Install WSL on Windows 11 and reboot
+### 1. Install WSL on Windows 11 and reboot
 wsl.exe –install
-2. Add nestedVirtualization to the end wsl2 config file (If the file doesn't exist, create it).
+
+### 2. Add nestedVirtualization to the end wsl2 config file (If the file doesn't exist, create it).
 - C:/Users/<Your_user>/.wslconfig 
 [wsl2]
 nestedVirtualization=true
-3. Download and install Docker for Windows and reboot
+
+### 3. Download and install Docker for Windows and reboot
 https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe 
 ![image](https://user-images.githubusercontent.com/33145073/162476379-beecb926-247d-425c-9fba-2822f63fe030.png)
 
@@ -16,7 +18,7 @@ https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
 
 ![image](https://user-images.githubusercontent.com/33145073/162476446-41630417-cd49-49d5-8639-e6a5f34f860e.png)
 
-4. Ensure x11-apps is installed. Use the command:
+### 4. Ensure x11-apps is installed. Use the command:
 - sudo apt update && sudo apt upgrade
 - sudo apt install x11-apps -y
 - sudo apt install cpu-checker
@@ -24,7 +26,7 @@ https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
 
 ![image](https://user-images.githubusercontent.com/33145073/162476536-bfa33b22-5f5c-4eea-96bc-f05fb218323e.png)
 
-5. Finally Run Docker command inside wsl bash - to run MacOSX big-sur or monterey
+### 5. Finally Run Docker command inside wsl bash - to run MacOSX big-sur or monterey
 1. sudo su
 2. big-sur MacOSX
 docker run -i \
@@ -52,14 +54,14 @@ docker run -i \
 Sample docker imaging install process output:
 ![image](https://user-images.githubusercontent.com/33145073/162476786-1d974d02-87e5-4096-8468-bf6cbdecb48a.png)
 
-6. Set VNC password and re-running docker after stopping 
+### 6. Set VNC password and re-running docker after stopping 
 -	Type: change vnc password into the docker terminal and set a VNC password 
 -	 next: STEP 7
 -	(When you want to stop QEMU and stop Docker image type: q)
 
 ![image](https://user-images.githubusercontent.com/33145073/162476839-83341443-d1f2-4391-8222-f067a301a096.png)
 
-7. Download VNC Viewer for Windows and connect to MACOSX
+### 7. Download VNC Viewer for Windows and connect to MACOSX
 Download VNC Viewer for Windows | VNC® Connect (realvnc.com)
 -	Start VNC Viewer and connect to localhost:5999 (Docker MACOSX) 
 
@@ -74,7 +76,7 @@ Download VNC Viewer for Windows | VNC® Connect (realvnc.com)
 
 ![image](https://user-images.githubusercontent.com/33145073/162477018-35835976-68f1-469e-912e-b9d1f15cd8a7.png)
 
-8. Erase partition and install MacOSX
+### 8. Erase partition and install MacOSX
 -	Select Disk Utility to erase QEMU Hardisk Media (Virtualized: First Disk)
 
 
