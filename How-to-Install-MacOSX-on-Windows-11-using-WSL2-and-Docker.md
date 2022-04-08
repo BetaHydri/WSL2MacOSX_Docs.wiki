@@ -30,30 +30,31 @@ https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe
 1. sudo su
 2. big-sur MacOSX:
 
-`docker run -i \`
- `--device /dev/kvm \`
- `-p 5999:5999 \`
- `-p 5998:5998 \`
- `-v /tmp/.X11-unix:/tmp/.X11-unix \`
- `-e "DISPLAY=${DISPLAY:-:0.0}" \`
- `-e EXTRA="-display none -vnc 0.0.0.0:99,password=on" \`
- `sickcodes/docker-osx:big-sur`
+`docker run -i
+ --device /dev/kvm
+ -p 5999:5999
+ -p 5998:5998
+ -v /tmp/.X11-unix:/tmp/.X11-unix
+ -e "DISPLAY=${DISPLAY:-:0.0}"
+ -e EXTRA="-display none -vnc 0.0.0.0:99,password=on"
+ sickcodes/docker-osx:big-sur`
+
 
  -----------------------------------------------------------------------------------------------------------------------------------------
 
 1.	sudo su
 2.	Monterey MacOSX:
 
-` docker run -it \`
-    `--device /dev/kvm \`
-    `-p 5999:5999 \`
-    `-p 5998:5998 \`
-    `-v /tmp/.X11-unix:/tmp/.X11-unix \`
-    `-e "DISPLAY=${DISPLAY:-:0.0}" \`
-    `-e EXTRA="-display none -vnc 0.0.0.0:99,password=on" \`
-    `-e GENERATE_UNIQUE=true \`
-    `-e MASTER_PLIST_URL='https://raw.githubusercontent.com/sickcodes/osx-serial-generator/master/config-custom.plist' \`
-    `sickcodes/docker-osx:Monterey`
+` docker run -it
+    --device /dev/kvm
+    -p 5999:5999 \
+    -p 5998:5998 \
+    -v /tmp/.X11-unix:/tmp/.X11-unix
+    -e "DISPLAY=${DISPLAY:-:0.0}"
+    -e EXTRA="-display none -vnc 0.0.0.0:99,password=on"
+    -e GENERATE_UNIQUE=true
+    -e MASTER_PLIST_URL='https://raw.githubusercontent.com/sickcodes/osx-serial-generator/master/config-custom.plist'
+    sickcodes/docker-osx:Monterey`
 
 Sample docker imaging install process output:
 
